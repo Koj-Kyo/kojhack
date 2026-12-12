@@ -28,8 +28,8 @@
 
 Added the `Fri 03 May 2024`
 
-Last update on Fri Dec 11 2026
+Last update on Sat Dec 12 2026
 
-**20 day before 2027 ⏱** days before new years
+**19 day before 2027 ⏱** days before new years
 
-🤖 This README.md is updated with horror, by Gabot ❤️
+🤖 This README.md is updated with love, by Gabot ❤️
